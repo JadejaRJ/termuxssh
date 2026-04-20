@@ -32,7 +32,7 @@ class TermuxSshApp extends StatelessWidget {
           onSurface: Colors.white,
         ),
         scaffoldBackgroundColor: const Color(0xFF1A1A2E),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           color: const Color(0xFF0F3460),
           elevation: 4,
           shape:
